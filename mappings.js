@@ -119,5 +119,32 @@ const fieldMappings = {
       series: 'rblSeries',
       maori: 'rblMaoriTM'
     }
+  },
+  pvr: {
+    prefix: 'MainContent_ctrlPVRSearch_',
+    number: 'GtNr',
+    applicationNumber: 'AppNr',
+    title: 'Title',
+    denomination: 'Denom',
+    commercialSynonyms: 'CommercialSyn',
+    breederReference: 'BreederRef',
+    plantCommonName: 'PtComName',
+    filingDateFrom: 'AcceptDateStart',
+    filingDateTo: 'AcceptDateEnd',
+    grantDateFrom: 'GrantDateStart',
+    grantDateTo: 'GrantDateEnd',
+    renewalDueDateFrom: 'NextRenewalDateStart',
+    renewalDueDateTo: 'NextRenewalDateEnd',
+    applicant: 'applicantNameSearch',
+    agent: 'LocalAgentNameSearch',
+    contact: 'CaseContactNameSearch',
+    breeder: 'BreederNameSearch',
+    button: 'lnkbtnSearch',
+    dropdowns: {
+      genus: 'ddlPlantGenus',
+      plantBotanicalName: 'ddlPlantKind',
+      act: 'ddlPVRAct',
+      useOfVariety: 'ddlUseVariety'
+    }
   }
 };

@@ -20,6 +20,8 @@ function extractRecordData(title) {
     register = 'ds';
   } else if (chunks[1].includes('Trade Mark') || chunks[1].includes('International')) {
     register = 'tm';
+  } else if (chunks[1].includes('Plant Variety Right')) {
+    register = 'pvr';
   }
 
   return { register, number: app_number };
@@ -36,7 +38,9 @@ function convertToISO(dateStr) {
 
 function extractSearchData(title) {
   let register;
-  if (title.includes('Patent')) {
+  if (title.includes('Plant Variety Right')) {
+    register = 'pvr';
+  } else if (title.includes('Patent')) {
     register = 'pt';
   } else if (title.includes('Design')) {
     register = 'ds';
